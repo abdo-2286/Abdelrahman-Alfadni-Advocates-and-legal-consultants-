@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عبدالرحمن الفادني للمحاماة</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #002147;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+    }
+
+    .lang-toggle {
+      background: white;
+      color: #002147;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    .hero {
+      background-color: #e3e3e3;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    section h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #002147;
+    }
+
+    footer {
+      background-color: #002147;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="site-name">عبدالرحمن الفادني للمحاماة</h1>
+    <nav>
+      <ul>
+        <li id="nav-home">الرئيسية</li>
+        <li id="nav-about">من نحن</li>
+        <li id="nav-services">الخدمات</li>
+        <li id="nav-contact">اتصل بنا</li>
+        <li><button class="lang-toggle" onclick="toggleLang()">English</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2 id="hero-title">الخبرة القانونية التي تستحقها</h2>
+    <p id="hero-desc">
+      نقدم لك استشارات قانونية مهنية وخدمات محاماة عالية الجودة لنساعدك على اتخاذ القرارات الصحيحة بثقة.
+    </p>
+  </section>
+
+  <section>
+    <h3 id="about-title">من نحن</h3>
+    <p id="about-desc">
+      مكتب عبدالرحمن الفادني للمحاماة والاستشارات القانونية يضم نخبة من المحامين المتخصصين في مختلف المجالات القانونية.
+    </p>
+  </section>
+
+  <section>
+    <h3 id="services-title">خدماتنا</h3>
+    <ul id="services-list">
+      <li>الاستشارات القانونية</li>
+      <li>المرافعات أمام المحاكم</li>
+      <li>صياغة العقود</li>
+      <li>التحكيم التجاري</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3 id="contact-title">اتصل بنا</h3>
+    <p id="contact-desc">راسلنا عبر البريد الإلكتروني أو اتصل بنا لحجز موعد.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 عبدالرحمن الفادني للمحاماة
+  </footer>
+
+  <script>
+    let currentLang = 'ar';
+
+    const content = {
+      ar: {
+        siteName: "عبدالرحمن الفادني للمحاماة",
+        nav: ["الرئيسية", "من نحن", "الخدمات", "اتصل بنا"],
+        heroTitle: "الخبرة القانونية التي تستحقها",
+        heroDesc: "نقدم لك استشارات قانونية مهنية وخدمات محاماة عالية الجودة لنساعدك على اتخاذ القرارات الصحيحة بثقة.",
+        aboutTitle: "من نحن",
+        aboutDesc: "مكتب عبدالرحمن الفادني للمحاماة والاستشارات القانونية يضم نخبة من المحامين المتخصصين في مختلف المجالات القانونية.",
+        servicesTitle: "خدماتنا",
+        servicesList: ["الاستشارات القانونية", "المرافعات أمام المحاكم", "صياغة العقود", "التحكيم التجاري"],
+        contactTitle: "اتصل بنا",
+        contactDesc: "راسلنا عبر البريد الإلكتروني أو اتصل بنا لحجز موعد.",
+        footer: "&copy; 2025 عبدالرحمن الفادني للمحاماة",
+        langBtn: "English",
+        dir: "rtl",
+        lang: "ar"
+      },
+      en: {
+        siteName: "Abdulrahman Alfadni Law Firm",
+        nav: ["Home", "About", "Services", "Contact"],
+        heroTitle: "Legal Expertise You Deserve",
+        heroDesc: "We offer you professional legal consultations and high-quality law services to help you make the right decisions confidently.",
+        aboutTitle: "About Us",
+        aboutDesc: "Abdulrahman Alfadni Law & Legal Consultancy brings together a team of experienced lawyers in various legal fields.",
+        servicesTitle: "Our Services",
+        servicesList: ["Legal Consultations", "Court Representation", "Contract Drafting", "Commercial Arbitration"],
+        contactTitle: "Contact Us",
+        contactDesc: "Email us or call to book an appointment.",
+        footer: "&copy; 2025 Abdulrahman Alfadni Law Firm",
+        langBtn: "العربية",
+        dir: "ltr",
+        lang: "en"
+      }
+    };
+
+    function toggleLang() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      const c = content[currentLang];
+
+      document.documentElement.lang = c.lang;
+      document.documentElement.dir = c.dir;
+
+      document.getElementById("site-name").textContent = c.siteName;
+      document.getElementById("nav-home").textContent = c.nav[0];
+      document.getElementById("nav-about").textContent = c.nav[1];
+      document.getElementById("nav-services").textContent = c.nav[2];
+      document.getElementById("nav-contact").textContent = c.nav[3];
+      document.querySelector(".lang-toggle").textContent = c.langBtn;
+
+      document.getElementById("hero-title").textContent = c.heroTitle;
+      document.getElementById("hero-desc").textContent = c.heroDesc;
+
+      document.getElementById("about-title").textContent = c.aboutTitle;
+      document.getElementById("about-desc").textContent = c.aboutDesc;
+
+      document.getElementById("services-title").textContent = c.servicesTitle;
+      const list = document.getElementById("services-list");
+      list.innerHTML = "";
+      c.servicesList.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        list.appendChild(li);
+      });
+
+      document.getElementById("contact-title").textContent = c.contactTitle;
+      document.getElementById("contact-desc").textContent = c.contactDesc;
+
+      document.querySelector("footer").innerHTML = c.footer;
+    }
+  </script>
+</body>
+</html>
